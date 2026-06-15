@@ -205,23 +205,6 @@ Displays robot state, transformation matrices, and joint information through a c
 
 ---
 
-# Demo
-
-Add screenshots or GIFs here.
-
-Example:
-
-```
-images/
-
-terminal-demo.png
-
-matlab-output.png
-
-robot-diagram.png
-```
-
----
 
 # Learning Outcomes
 
