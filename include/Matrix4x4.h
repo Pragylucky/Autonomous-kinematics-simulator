@@ -1,13 +1,4 @@
 #pragma once
-// =============================================================================
-//  Matrix4x4.h  —  4×4 Homogeneous Transformation Matrix
-//  Author : Autonomous Systems & Kinematics Simulator
-//
-//  Memory layout : row-major, stored as double m[4][4].
-//  Design intent : Zero heap allocations. All heavy paths use const-refs.
-//                  Pure-math static factories for rotation & translation.
-// =============================================================================
-
 #include "Vector3.h"
 #include <cmath>
 #include <ostream>
