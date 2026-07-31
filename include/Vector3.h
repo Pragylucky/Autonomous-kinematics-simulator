@@ -1,10 +1,4 @@
 #pragma once
-// =============================================================================
-//  Vector3.h  —  Lightweight 3-component vector for 3D kinematics
-//  Author : Autonomous Systems & Kinematics Simulator
-//  Notes  : All methods are constexpr/noexcept where possible to enable
-//           compile-time optimisation and zero-overhead abstractions.
-// =============================================================================
 
 #include <cmath>
 #include <ostream>
